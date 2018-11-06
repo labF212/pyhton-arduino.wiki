@@ -17,4 +17,6 @@ Connetio
     10. 1 Micro Servo 9G de 180º 
     11. Cabos de ligação
     12.  1 Breadboard
-![Materiais](pyhton-arduino/componentes.png)
+
+
+[Componentes](pyhton-arduino/componentes.png)
