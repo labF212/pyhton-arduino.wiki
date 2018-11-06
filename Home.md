@@ -139,6 +139,5 @@ I have used the same materials and connections to make this project.
 	</table>
 </dl>
 <h2>Esquema de Ligações</h2>
-![texto](https://cdn.instructables.com/FN1/DJK7/J5SFXVLT/FN1DJK7J5SFXVLT.MEDIUM.jpg)
 
-![texto](https://cdn.instructables.com/FN1/DJK7/J5SFXVLT/FN1DJK7J5SFXVLT.MEDIUM.jpg)
+![Connection Diagram](https://cdn.instructables.com/FN1/DJK7/J5SFXVLT/FN1DJK7J5SFXVLT.MEDIUM.jpg)
