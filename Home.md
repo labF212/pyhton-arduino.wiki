@@ -21,8 +21,6 @@ I have used the same materials and connections to make this project.
 
 ![Componentes](https://github.com/labF212/pyhton-arduino/blob/master/componentes.png)
 
-Sprite
-
 <dl>
 	<dd>
 	<table width="559" cellpadding="0" cellspacing="0" style="page-break-before: auto; page-break-after: auto; page-break-inside: auto">
