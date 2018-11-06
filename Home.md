@@ -2,7 +2,7 @@ Welcome to the pyhton-arduino wiki!
 
 This project is a "fork" of [https://mjrobot.org/2017/08/12/aprendendo-eletronica-com-o-arduino-e-a-linguagem-scratch-2-0/](https://mjrobot.org/2017/08/12/aprendendo-eletronica-com-o-arduino-e-a-linguagem-scratch-2-0/).
 I have used the same materials and connections to make this project.
-Connetio
+
 
 # Lista de materiais (BOM)
     1. 1 Arduino UNO ou equivalente
@@ -19,4 +19,4 @@ Connetio
     12.  1 Breadboard
 
 
-[Componentes](pyhton-arduino/componentes.png)
+![Componentes](https://github.com/labF212/pyhton-arduino/blob/master/componentes.png)
