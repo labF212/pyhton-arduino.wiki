@@ -3,3 +3,6 @@
 3. Em <i>Devices</i> remover o **Codey** pressionado na cruz. Adicionar o **Arduino Uno** no separador _Devices_ . Também é possível programar o **Arduino Mega**.
 4. Para programar "basta" arrastar os blocos para a zona de programação. Para visualizar o código produzido (traduzido) em Arduino pressionar **</>**. 
 5. Para carregar ficheiros do computador para o **mBlock**, faça _Open From Your Computer_.
+
+![Exemplo de Programação](pyhton-arduino/mBlock - Chromium_003.png)
+
