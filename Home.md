@@ -138,3 +138,5 @@ I have used the same materials and connections to make this project.
 		</tr>
 	</table>
 </dl>
+![Esquema de Ligações](https://cdn.instructables.com/ORIG/FN1/DJK7/J5SFXVLT/FN1DJK7J5SFXVLT.png)
+![es](https://cdn.instructables.com/ORIG/FN1/DJK7/J5SFXVLT/FN1DJK7J5SFXVLT.png)
