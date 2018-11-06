@@ -29,7 +29,7 @@ I have used the same materials and connections to make this project.
 		<tr>
 			<td width="470" bgcolor="#009353" style="background: #009353" style="border-top: 1px solid #009353; border-bottom: none; border-left: 1px solid #009353; border-right: none; padding: 0cm">
 				<p align="center" style="border: none; padding: 0cm; font-variant: normal; letter-spacing: normal; font-style: normal; orphans: 2; widows: 2; text-decoration: none">
-				<span style="display: inline-block; border: none; padding: 0cm"><font face="Liberation Sans, sans-serif"><font size="3" style="font-size: 12pt"><b><span style="text-decoration: none"><font color="#ffffff">Sprite</span></span></b></font></font></font></p>
+				<span style="display: inline-block; border: none; padding: 0cm"><font face="Liberation Sans, sans-serif"><font size="3" style="font-size: 12pt"><b><span style="text-decoration: none"><font color="#ffffff">Sensores e Actuadores</span></span></b></font></font></font></p>
 			</td>
 			<td width="87" bgcolor="#009353" style="background: #009353" style="border-top: 1px solid #009353; border-bottom: none; border-left: none; border-right: 1px solid #009353; padding: 0cm">
 				<p align="center" style="border: none; padding: 0cm; font-variant: normal; letter-spacing: normal; font-style: normal; orphans: 2; widows: 2; text-decoration: none">
