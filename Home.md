@@ -2,7 +2,10 @@ Welcome to the pyhton-arduino wiki!
 
 This project is a "fork" of [https://mjrobot.org/2017/08/12/aprendendo-eletronica-com-o-arduino-e-a-linguagem-scratch-2-0/](https://mjrobot.org/2017/08/12/aprendendo-eletronica-com-o-arduino-e-a-linguagem-scratch-2-0/).
 I have used the same materials and connections to make this project. The rest was new ideas and compiling....
-
+To do so you have to follow this steps:
+1. Get or by and connect the materials
+2. Get the software. All opensource except mBlock(it's free).
+3. Program as you wish or make a better copy and share.
 
 # Lista de materiais (BOM)
     1. 1 Arduino UNO ou equivalente
