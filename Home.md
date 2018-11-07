@@ -1,6 +1,6 @@
 # Welcome to the pyhton-arduino wiki!
 
-This project is a "fork" of [https://mjrobot.org/2017/08/12/aprendendo-eletronica-com-o-arduino-e-a-linguagem-scratch-2-0/](https://mjrobot.org/2017/08/12/aprendendo-eletronica-com-o-arduino-e-a-linguagem-scratch-2-0/).
+This project is a "fork" of [https://mjrobot.org/2017/08/12/aprendendo-eletronica-com-o-arduino-e-a-linguagem-scratch-2-0/](https://mjrobot.org/2017/08/12/aprendendo-eletronica-com-o-arduino-e-a-linguagem-scratch-2-0/) and [python-to-plot-graph-of-serial-data](http://arduino-er.blogspot.com/2015/04/python-to-plot-graph-of-serial-data.html).
 I have used the same materials and connections to make this project. The rest was new ideas and compiling....
 To do so you have to follow this steps:
 1. Get or by and connect the materials
@@ -9,7 +9,7 @@ To do so you have to follow this steps:
 
 # Bem Vindo à Wiki de pyhton-arduino!
 
-Este projecto é "fork" de [https://mjrobot.org/2017/08/12/aprendendo-eletronica-com-o-arduino-e-a-linguagem-scratch-2-0/](https://mjrobot.org/2017/08/12/aprendendo-eletronica-com-o-arduino-e-a-linguagem-scratch-2-0/).
+Este projecto é "fork" de [https://mjrobot.org/2017/08/12/aprendendo-eletronica-com-o-arduino-e-a-linguagem-scratch-2-0/](https://mjrobot.org/2017/08/12/aprendendo-eletronica-com-o-arduino-e-a-linguagem-scratch-2-0/) e [python-to-plot-graph-of-serial-data](http://arduino-er.blogspot.com/2015/04/python-to-plot-graph-of-serial-data.html).
 Usei os mesmos materiais e ligações para fazer este projecto. O resto foram novas ideias e compilações....
 Para executar este projecto deve seguir os seguintes passos:
 1. Possuir ou comprar os materiais e executar as respectivas ligações
