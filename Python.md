@@ -9,7 +9,7 @@ pip3 install --upgrade pip<br />
 reboot<br />
 sudo pip3 install jupyter</p>
 
-apagar os pacotes descarregados para libertar espaço:
-sudo apt-get clean
+<p>Apagar os pacotes descarregados para libertar espaço:<br />
+sudo apt-get clean</p>
 
-Pode-se, também, para ser ainda mais fácil instalar o [https://www.anaconda.com/download/](Anaconda).
+Pode-se, também, para ser ainda mais fácil instalar o programa Anaconda em: [https://www.anaconda.com/download/](Anaconda).
