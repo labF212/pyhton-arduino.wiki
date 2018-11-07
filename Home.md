@@ -1,6 +1,6 @@
 # Welcome to the pyhton-arduino wiki!
 
-This project is a "fork" of [https://mjrobot.org/2017/08/12/aprendendo-eletronica-com-o-arduino-e-a-linguagem-scratch-2-0/](https://mjrobot.org/2017/08/12/aprendendo-eletronica-com-o-arduino-e-a-linguagem-scratch-2-0/) and [python-to-plot-graph-of-serial-data](http://arduino-er.blogspot.com/2015/04/python-to-plot-graph-of-serial-data.html).
+This project is a "fork" of [https://mjrobot.org/2017/08/12/aprendendo-eletronica-com-o-arduino-e-a-linguagem-scratch-2-0/](https://mjrobot.org/2017/08/12/aprendendo-eletronica-com-o-arduino-e-a-linguagem-scratch-2-0/) and [python-to-plot-graph-of-serial-data](http://arduino-er.blogspot.com/2015/04/python-to-plot-graph-of-serial-data.html) or [Youtube](https://www.youtube.com/watch?v=zH0MGNJbenc&list=PLGs0VKk2DiYylFUUMMv9WiL3x3tpscDUQ&index=11).
 I have used the same materials and connections to make this project. The rest was new ideas and compiling....
 To do so you have to follow this steps:
 1. Get or by and connect the materials
