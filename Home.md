@@ -1,6 +1,6 @@
 # Welcome to the pyhton-arduino wiki!
 
-This project is a "fork" of [https://mjrobot.org/2017/08/12/aprendendo-eletronica-com-o-arduino-e-a-linguagem-scratch-2-0/](https://mjrobot.org/2017/08/12/aprendendo-eletronica-com-o-arduino-e-a-linguagem-scratch-2-0/) and [python-to-plot-graph-of-serial-data](http://arduino-er.blogspot.com/2015/04/python-to-plot-graph-of-serial-data.html) or [Youtube](https://www.youtube.com/watch?v=zH0MGNJbenc&list=PLGs0VKk2DiYylFUUMMv9WiL3x3tpscDUQ&index=11).
+This project is a "fork" of [https://mjrobot.org/2017/08/12/aprendendo-eletronica-com-o-arduino-e-a-linguagem-scratch-2-0/](https://mjrobot.org/2017/08/12/aprendendo-eletronica-com-o-arduino-e-a-linguagem-scratch-2-0/) and [python-to-plot-graph-of-serial-data](http://arduino-er.blogspot.com/2015/04/python-to-plot-graph-of-serial-data.html) or [toptechboy - number of data to colect in graph](http://www.toptechboy.com/using-python-with-arduino-lessons/) or [WaveShapePlay - saving to a file and "speak" to arduino](https://www.youtube.com/watch?v=iKGYbMD3NT8&list=PLb1SYTph-GZJb1CFM7ioVY9XJYlPVUBQy&index=1) or [dalegambil - Tkinter Interface](https://github.com/dalegambill/PythonTerminal).
 I have used the same materials and connections to make this project. The rest was new ideas and compiling....
 To do so you have to follow this steps:
 1. Get or by and connect the materials
