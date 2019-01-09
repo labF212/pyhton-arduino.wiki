@@ -13,7 +13,7 @@ Este projecto é "fork" de [https://mjrobot.org/2017/08/12/aprendendo-eletronica
 Usei os mesmos materiais e ligações para fazer este projecto. O resto foram novas ideias e compilações....
 Para executar este projecto deve seguir os seguintes passos:
 1. Possuir ou comprar os materiais e executar as respectivas ligações
-2. Obter os programas necessários. São todos de código fonte aberta excepto mBlock(grátis).
+2. Obter os programas necessários. 
 3. Programe como quiser ou faça uma cópia ainda melhor e partilhe.
 
 # Lista de materiais (BOM)
